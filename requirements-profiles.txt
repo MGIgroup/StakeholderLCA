@@ -1,0 +1,7 @@
+# Only needed to regenerate the importance profiles (src/weight_generation, src/analysis/mc_uncertainty_stakeholder.py).
+# The reconciliation models are solved with GAMS/BARON through Pyomo; nash.py uses SciPy only.
+pyomo>=6.7
+pandas
+numpy
+scipy
+openpyxl

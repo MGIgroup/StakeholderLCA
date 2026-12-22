@@ -1,0 +1,10 @@
+id,short,name,tn_mg_l,tp_mg_l,cost_2014_usd_m3,eutrophication_kg_n_eq_m3,climate,acidification,particulate,ozone,smog,ecotoxicity,cancer,noncancer
+1,AS,Conventional activated sludge,30,4.9,0.64,0.07,0.500,0.014,1.4e-3,3.9e-6,0.13,338,4.3e-9,1.2e-7
+2-1,A2O,Anaerobic/anoxic/oxic,8.0,0.29,0.74,9.8e-3,0.736,0.031,3.3e-3,3.8e-6,0.26,385,5.1e-9,1.3e-7
+2-2,AS3,Three-sludge activated sludge,7.8,1.0,1.2,0.02,0.912,0.034,3.5e-3,2.0e-6,0.29,409,9.9e-9,1.4e-7
+3-1,B5,Five-stage Bardenpho,6.0,0.22,0.84,6.8e-3,0.955,0.033,3.6e-3,7.6e-6,0.28,269,4.5e-9,1.0e-7
+3-2,MUCT,Modified University of Cape Town,6.0,0.22,0.86,6.9e-3,0.924,0.036,3.9e-3,3.7e-6,0.30,283,4.1e-9,9.0e-8
+4-1,B5/Den,Five-stage Bardenpho with denitrification filter,3.0,0.10,0.94,6.1e-3,1.061,0.041,4.5e-3,7.4e-6,0.34,292,5.2e-9,1.1e-7
+4-2,MBR,Four-stage Bardenpho membrane bioreactor,3.0,0.10,0.89,6.8e-3,1.033,0.040,4.4e-3,7.3e-6,0.33,208,3.7e-9,5.0e-8
+5-1,B5/RO,Five-stage Bardenpho with sidestream reverse osmosis,0.78,0.02,1.4,7.5e-3,1.742,0.094,0.01,7.7e-6,0.75,317,6.4e-9,7.7e-8
+5-2,MBR/RO,Five-stage Bardenpho membrane bioreactor with sidestream reverse osmosis,1.9,0.02,1.3,7.5e-3,1.682,0.090,0.01,7.7e-6,0.72,286,5.7e-9,6.1e-8

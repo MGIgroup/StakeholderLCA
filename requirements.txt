@@ -1,0 +1,7 @@
+# Versions used for the published results (Python 3.11). pymcdm must stay at 1.2.0: see README.md.
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+pymcdm==1.2.0

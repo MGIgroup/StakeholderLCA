@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="563.964485pt" height="304.597778pt" viewBox="0 0 563.964485 304.597778" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 304.597778 
+L 563.964485 304.597778 
+L 563.964485 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 152.093173 251.136 
+L 457.894748 251.136 
+L 457.894748 7.2 
+L 152.093173 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m446c446827" d="M 0 0 
+L 0 3.5 
+" style="stroke: #222222; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m446c446827" x="157.973972" y="251.136" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #222222" x="157.973972" y="263.232191" transform="rotate(-0 157.973972 263.232191)">United States</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m446c446827" x="452.013948" y="251.136" style="fill: #222222; stroke: #222222; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-weight: 700; font-size: 7px; font-family: 'Arial'; text-anchor: middle; fill: #222222" x="452.013948" y="263.232191" transform="rotate(-0 452.013948 263.232191)">Illinois</text>
+     </g>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #222222" x="304.99396" y="274.529555" transform="rotate(-0 304.99396 274.529555)">DSR Profile</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="line2d_3">
+    <path d="M 152.093173 120.814027 
+L 457.894748 120.814027 
+" clip-path="url(#p63d7887f00)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 157.973972 14.997041 
+L 452.013948 37.274301 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <defs>
+     <path id="mbf47f375dd" d="M 0 1.75 
+C 0.464105 1.75 0.909265 1.565609 1.237437 1.237437 
+C 1.565609 0.909265 1.75 0.464105 1.75 0 
+C 1.75 -0.464105 1.565609 -0.909265 1.237437 -1.237437 
+C 0.909265 -1.565609 0.464105 -1.75 0 -1.75 
+C -0.464105 -1.75 -0.909265 -1.565609 -1.237437 -1.237437 
+C -1.565609 -0.909265 -1.75 -0.464105 -1.75 0 
+C -1.75 0.464105 -1.565609 0.909265 -1.237437 1.237437 
+C -0.909265 1.565609 -0.464105 1.75 0 1.75 
+z
+" style="stroke: #000000; stroke-width: 0.5"/>
+    </defs>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="14.997041" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="37.274301" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_5">
+    <path d="M 157.973972 26.135671 
+L 452.013948 26.135671 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="26.135671" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="26.135671" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_6">
+    <path d="M 157.973972 37.274301 
+L 452.013948 14.997041 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="37.274301" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="14.997041" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_7">
+    <path d="M 157.973972 48.412932 
+L 452.013948 48.412932 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="48.412932" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="48.412932" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_8">
+    <path d="M 157.973972 59.551562 
+L 452.013948 70.690192 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="59.551562" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="70.690192" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <path d="M 157.973972 92.967452 
+L 452.013948 104.106082 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="92.967452" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="104.106082" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path d="M 157.973972 115.244712 
+L 452.013948 81.828822 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="115.244712" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="81.828822" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 157.973972 126.383342 
+L 452.013948 193.215123 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="126.383342" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="193.215123" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_12">
+    <path d="M 157.973972 170.937863 
+L 452.013948 237.769644 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="170.937863" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="237.769644" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 157.973972 182.076493 
+L 452.013948 159.799233 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="182.076493" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="159.799233" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_14">
+    <path d="M 157.973972 237.769644 
+L 452.013948 148.660603 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="237.769644" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="148.660603" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 157.973972 245.566685 
+L 452.013948 170.937863 
+" style="fill: none; stroke: #b5b5b5; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#mbf47f375dd" x="157.973972" y="245.566685" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#mbf47f375dd" x="452.013948" y="170.937863" style="fill: #b5b5b5; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 152.093173 251.136 
+L 152.093173 7.2 
+" style="fill: none; stroke: #222222; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 457.894748 251.136 
+L 457.894748 7.2 
+" style="fill: none; stroke: #222222; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 152.093173 251.136 
+L 457.894748 251.136 
+" style="fill: none; stroke: #222222; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 152.093173 7.2 
+L 457.894748 7.2 
+" style="fill: none; stroke: #222222; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="16.756807" transform="rotate(-0 146.212373 16.756807)">Wood pulp</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="39.034067" transform="rotate(-0 463.775547 39.034067)">Wood pulp</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="27.895437" transform="rotate(-0 146.212373 27.895437)">Corn products</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="27.895437" transform="rotate(-0 463.775547 27.895437)">Corn products</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="39.034001" transform="rotate(-0 146.212373 39.034001)">Grains (wheat, corn, rice)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="16.75674" transform="rotate(-0 463.775547 16.75674)">Grains (wheat, corn, rice)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="50.172697" transform="rotate(-0 146.212373 50.172697)">Flours and malts</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="50.172697" transform="rotate(-0 463.775547 50.172697)">Flours and malts</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="61.311261" transform="rotate(-0 146.212373 61.311261)">Lime and gypsum products</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="72.449891" transform="rotate(-0 463.775547 72.449891)">Lime and gypsum products</text>
+   </g>
+   <g id="line2d_16">
+    <path d="M 157.973972 70.690192 
+L 452.013948 126.383342 
+" style="fill: none; stroke: #1f77b4; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m5d7408e4e9" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #000000; stroke-width: 0.5"/>
+    </defs>
+    <g>
+     <use xlink:href="#m5d7408e4e9" x="157.973972" y="70.690192" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#m5d7408e4e9" x="452.013948" y="126.383342" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="72.449957" transform="rotate(-0 146.212373 72.449957)">Cardboard</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="128.143108" transform="rotate(-0 463.775547 128.143108)">Cardboard</text>
+   </g>
+   <g id="line2d_17">
+    <path d="M 157.973972 81.828822 
+L 452.013948 137.521973 
+" style="fill: none; stroke: #1f77b4; stroke-width: 2; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#m5d7408e4e9" x="157.973972" y="81.828822" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#m5d7408e4e9" x="452.013948" y="137.521973" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="83.588588" transform="rotate(-0 146.212373 83.588588)">Paper</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="139.281738" transform="rotate(-0 463.775547 139.281738)">Paper</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="94.727218" transform="rotate(-0 146.212373 94.727218)">Tobacco, cotton, other crops</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="105.865848" transform="rotate(-0 463.775547 105.865848)">Tobacco, cotton, other crops</text>
+   </g>
+   <g id="line2d_18">
+    <path d="M 157.973972 104.106082 
+L 452.013948 182.076493 
+" style="fill: none; stroke: #1f77b4; stroke-width: 2; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#m5d7408e4e9" x="157.973972" y="104.106082" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#m5d7408e4e9" x="452.013948" y="182.076493" style="fill: #1f77b4; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="105.865781" transform="rotate(-0 146.212373 105.865781)">Basic organic chemicals</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="183.836192" transform="rotate(-0 463.775547 183.836192)">Basic organic chemicals</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="117.004412" transform="rotate(-0 146.212373 117.004412)">Poultry farms</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="83.588521" transform="rotate(-0 463.775547 83.588521)">Poultry farms</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="128.143042" transform="rotate(-0 146.212373 128.143042)">Solid waste landfilling</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="194.974823" transform="rotate(-0 463.775547 194.974823)">Solid waste landfilling</text>
+   </g>
+   <g id="line2d_19">
+    <path d="M 157.973972 137.521973 
+L 452.013948 115.244712 
+" style="fill: none; stroke: #ff7f0e; stroke-width: 2; stroke-linecap: square"/>
+    <defs>
+     <path id="m64bd90582a" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #000000; stroke-width: 0.5"/>
+    </defs>
+    <g>
+     <use xlink:href="#m64bd90582a" x="157.973972" y="137.521973" style="fill: #ff7f0e; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#m64bd90582a" x="452.013948" y="115.244712" style="fill: #ff7f0e; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="139.281738" transform="rotate(-0 146.212373 139.281738)">Cement</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="117.004478" transform="rotate(-0 463.775547 117.004478)">Cement</text>
+   </g>
+   <g id="line2d_20">
+    <path d="M 157.973972 148.660603 
+L 452.013948 59.551562 
+" style="fill: none; stroke: #ff7f0e; stroke-width: 2; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#m64bd90582a" x="157.973972" y="148.660603" style="fill: #ff7f0e; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#m64bd90582a" x="452.013948" y="59.551562" style="fill: #ff7f0e; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="150.420368" transform="rotate(-0 146.212373 150.420368)">Cattle ranches, feedlots</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="61.311327" transform="rotate(-0 463.775547 61.311327)">Cattle ranches, feedlots</text>
+   </g>
+   <g id="line2d_21">
+    <path d="M 157.973972 159.799233 
+L 452.013948 92.967452 
+" style="fill: none; stroke: #ff7f0e; stroke-width: 2; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#m64bd90582a" x="157.973972" y="159.799233" style="fill: #ff7f0e; stroke: #000000; stroke-width: 0.5"/>
+     <use xlink:href="#m64bd90582a" x="452.013948" y="92.967452" style="fill: #ff7f0e; stroke: #000000; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="161.558999" transform="rotate(-0 146.212373 161.558999)">Dairies</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="94.727218" transform="rotate(-0 463.775547 94.727218)">Dairies</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="172.697562" transform="rotate(-0 146.212373 172.697562)">Ready-mix concrete</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="239.529343" transform="rotate(-0 463.775547 239.529343)">Ready-mix concrete</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="183.838185" transform="rotate(-0 146.212373 183.838185)">Other animal food</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="161.560924" transform="rotate(-0 463.775547 161.560924)">Other animal food</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="239.529343" transform="rotate(-0 146.212373 239.529343)">Vegetable oils and by-products</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="150.420302" transform="rotate(-0 463.775547 150.420302)">Vegetable oils and by-products</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: end; fill: #222222" x="146.212373" y="247.326384" transform="rotate(-0 146.212373 247.326384)">Packaged meat (not poultry) (30)</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.8px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="463.775547" y="172.697562" transform="rotate(-0 463.775547 172.697562)">Packaged meat (not poultry)</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial'; fill: #222222" transform="translate(13.024219 193.266467) rotate(-90)">Position (highest impact at the top)</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_7">
+     <path d="M 181.971812 297.397778 
+L 428.016109 297.397778 
+Q 429.316109 297.397778 429.316109 296.097778 
+L 429.316109 287.39768 
+Q 429.316109 286.09768 428.016109 286.09768 
+L 181.971812 286.09768 
+Q 180.671812 286.09768 180.671812 287.39768 
+L 180.671812 296.097778 
+Q 180.671812 297.397778 181.971812 297.397778 
+z
+" style="fill: #ffffff; stroke: #000000; stroke-linejoin: miter"/>
+    </g>
+    <g id="line2d_22">
+     <path d="M 183.271812 291.154858 
+L 189.771812 291.154858 
+L 196.271812 291.154858 
+" style="fill: none; stroke: #ff7f0e; stroke-width: 2; stroke-linecap: square"/>
+     <defs>
+      <path id="mb72b41538f" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #000000"/>
+     </defs>
+     <g>
+      <use xlink:href="#mb72b41538f" x="189.771812" y="291.154858" style="fill: #ff7f0e; stroke: #000000"/>
+     </g>
+    </g>
+    <g id="text_41">
+     <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="201.471812" y="293.429858" transform="rotate(-0 201.471812 293.429858)">Enters the Top Ten</text>
+    </g>
+    <g id="line2d_23">
+     <path d="M 272.367515 291.154858 
+L 278.867515 291.154858 
+L 285.367515 291.154858 
+" style="fill: none; stroke: #1f77b4; stroke-width: 2; stroke-linecap: square"/>
+     <defs>
+      <path id="mfcb6247168" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #000000"/>
+     </defs>
+     <g>
+      <use xlink:href="#mfcb6247168" x="278.867515" y="291.154858" style="fill: #1f77b4; stroke: #000000"/>
+     </g>
+    </g>
+    <g id="text_42">
+     <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="290.567515" y="293.429858" transform="rotate(-0 290.567515 293.429858)">Leaves the Top Ten</text>
+    </g>
+    <g id="line2d_24">
+     <path d="M 363.277124 291.154858 
+L 369.777124 291.154858 
+L 376.277124 291.154858 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #000000; stroke-width: 0.9"/>
+    </g>
+    <g id="text_43">
+     <text style="font-weight: 700; font-size: 6.5px; font-family: 'Arial'; text-anchor: start; fill: #222222" x="381.477124" y="293.429858" transform="rotate(-0 381.477124 293.429858)">Top Ten Cutoff</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p63d7887f00">
+   <rect x="152.093173" y="7.2" width="305.801575" height="243.936"/>
+  </clipPath>
+ </defs>
+</svg>

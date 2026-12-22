@@ -1,0 +1,1125 @@
+{
+ "criteria": [
+  "climate",
+  "acidification",
+  "particulate",
+  "ozone",
+  "smog",
+  "ecotoxicity",
+  "cancer",
+  "noncancer"
+ ],
+ "commodities": 408,
+ "worst_layer": [
+  {
+   "id": "1111A0/US",
+   "name": "Fresh soybeans, canola, flaxseeds, and other oilseeds"
+  },
+  {
+   "id": "1111B0/US",
+   "name": "Fresh wheat, corn, rice, and other grains"
+  },
+  {
+   "id": "111200/US",
+   "name": "Fresh vegetables, melons, and potatoes"
+  },
+  {
+   "id": "111900/US",
+   "name": "Tobacco, cotton, sugarcane, peanuts, sugar beets, herbs and spices, and other crops"
+  },
+  {
+   "id": "112120/US",
+   "name": "Dairies"
+  },
+  {
+   "id": "1121A0/US",
+   "name": "Cattle ranches and feedlots"
+  },
+  {
+   "id": "112300/US",
+   "name": "Poultry farms"
+  },
+  {
+   "id": "112A00/US",
+   "name": "Animal farms and aquaculture ponds (except cattle and poultry)"
+  },
+  {
+   "id": "212230/US",
+   "name": "Copper, nickel, lead, and zinc"
+  },
+  {
+   "id": "2122A0/US",
+   "name": "Iron, gold, silver, and other metal ores"
+  },
+  {
+   "id": "2123A0/US",
+   "name": "Sand, gravel, clay, phosphate, other nonmetallic minerals"
+  },
+  {
+   "id": "221100/US",
+   "name": "Electricity"
+  },
+  {
+   "id": "221300/US",
+   "name": "Drinking water and wastewater treatment"
+  },
+  {
+   "id": "321100/US",
+   "name": "Lumber and treated lumber"
+  },
+  {
+   "id": "327310/US",
+   "name": "Cement"
+  },
+  {
+   "id": "327320/US",
+   "name": "Ready-mix concrete"
+  },
+  {
+   "id": "327400/US",
+   "name": "Lime and gypsum products"
+  },
+  {
+   "id": "327992/US",
+   "name": "Ground or treated minerals and earth"
+  },
+  {
+   "id": "331410/US",
+   "name": "Copper, gold and silver concentrates"
+  },
+  {
+   "id": "331490/US",
+   "name": "Other secondary nonferrous metal products"
+  },
+  {
+   "id": "311119/US",
+   "name": "Other animal food"
+  },
+  {
+   "id": "311210/US",
+   "name": "Flours and malts"
+  },
+  {
+   "id": "311221/US",
+   "name": "Corn products"
+  },
+  {
+   "id": "311225/US",
+   "name": "Refined vegetable, olive, and seed oils"
+  },
+  {
+   "id": "311224/US",
+   "name": "Vegetable oils and by-products"
+  },
+  {
+   "id": "311940/US",
+   "name": "Seasonings and dressings"
+  },
+  {
+   "id": "322110/US",
+   "name": "Wood pulp"
+  },
+  {
+   "id": "322120/US",
+   "name": "Paper"
+  },
+  {
+   "id": "322130/US",
+   "name": "Cardboard"
+  },
+  {
+   "id": "324121/US",
+   "name": "Asphalt pavement"
+  },
+  {
+   "id": "325120/US",
+   "name": "Compressed Gases"
+  },
+  {
+   "id": "325180/US",
+   "name": "Other basic inorganic chemicals"
+  },
+  {
+   "id": "325190/US",
+   "name": "Other basic organic chemicals"
+  },
+  {
+   "id": "325211/US",
+   "name": "Plastics"
+  },
+  {
+   "id": "325310/US",
+   "name": "Fertilizers"
+  },
+  {
+   "id": "325320/US",
+   "name": "Pesticides"
+  },
+  {
+   "id": "3259A0/US",
+   "name": "Chemicals (except basic chemicals, agrichemicals, polymers, paints, pharmaceuticals,soaps, cleaning compounds)"
+  },
+  {
+   "id": "562HAZ/US",
+   "name": "Hazardous waste collection treatment and disposal"
+  },
+  {
+   "id": "562212/US",
+   "name": "Solid waste landfilling"
+  }
+ ],
+ "top_ten": {
+  "promethee": {
+   "distinct": 25,
+   "distinct_on_layer": 21,
+   "places": 2550,
+   "places_on_layer": 2535
+  },
+  "topsis": {
+   "distinct": 25,
+   "distinct_on_layer": 17,
+   "places": 2550,
+   "places_on_layer": 2289
+  }
+ },
+ "spearman_between_midpoints": [
+  [
+   "climate",
+   "acidification",
+   0.949
+  ],
+  [
+   "climate",
+   "particulate",
+   0.928
+  ],
+  [
+   "climate",
+   "ozone",
+   0.786
+  ],
+  [
+   "climate",
+   "smog",
+   0.954
+  ],
+  [
+   "climate",
+   "ecotoxicity",
+   0.767
+  ],
+  [
+   "climate",
+   "cancer",
+   0.917
+  ],
+  [
+   "climate",
+   "noncancer",
+   0.772
+  ],
+  [
+   "acidification",
+   "particulate",
+   0.968
+  ],
+  [
+   "acidification",
+   "ozone",
+   0.788
+  ],
+  [
+   "acidification",
+   "smog",
+   0.947
+  ],
+  [
+   "acidification",
+   "ecotoxicity",
+   0.829
+  ],
+  [
+   "acidification",
+   "cancer",
+   0.897
+  ],
+  [
+   "acidification",
+   "noncancer",
+   0.71
+  ],
+  [
+   "particulate",
+   "ozone",
+   0.798
+  ],
+  [
+   "particulate",
+   "smog",
+   0.92
+  ],
+  [
+   "particulate",
+   "ecotoxicity",
+   0.857
+  ],
+  [
+   "particulate",
+   "cancer",
+   0.891
+  ],
+  [
+   "particulate",
+   "noncancer",
+   0.723
+  ],
+  [
+   "ozone",
+   "smog",
+   0.773
+  ],
+  [
+   "ozone",
+   "ecotoxicity",
+   0.817
+  ],
+  [
+   "ozone",
+   "cancer",
+   0.75
+  ],
+  [
+   "ozone",
+   "noncancer",
+   0.612
+  ],
+  [
+   "smog",
+   "ecotoxicity",
+   0.707
+  ],
+  [
+   "smog",
+   "cancer",
+   0.955
+  ],
+  [
+   "smog",
+   "noncancer",
+   0.789
+  ],
+  [
+   "ecotoxicity",
+   "cancer",
+   0.68
+  ],
+  [
+   "ecotoxicity",
+   "noncancer",
+   0.537
+  ],
+  [
+   "cancer",
+   "noncancer",
+   0.857
+  ]
+ ],
+ "stability": [
+  {
+   "id": "311221/US",
+   "name": "Corn products",
+   "on_worst_layer": true,
+   "in_top_ten": 255,
+   "median": 2.0,
+   "p05": 1.0,
+   "p95": 5.0,
+   "best": 1,
+   "worst": 8
+  },
+  {
+   "id": "322110/US",
+   "name": "Wood pulp",
+   "on_worst_layer": true,
+   "in_top_ten": 254,
+   "median": 2.0,
+   "p05": 1.0,
+   "p95": 6.0,
+   "best": 1,
+   "worst": 11
+  },
+  {
+   "id": "1111B0/US",
+   "name": "Fresh wheat, corn, rice, and other grains",
+   "on_worst_layer": true,
+   "in_top_ten": 251,
+   "median": 3.0,
+   "p05": 1.0,
+   "p95": 7.0,
+   "best": 1,
+   "worst": 11
+  },
+  {
+   "id": "311210/US",
+   "name": "Flours and malts",
+   "on_worst_layer": true,
+   "in_top_ten": 235,
+   "median": 4.0,
+   "p05": 3.0,
+   "p95": 11.0,
+   "best": 2,
+   "worst": 16
+  },
+  {
+   "id": "327400/US",
+   "name": "Lime and gypsum products",
+   "on_worst_layer": true,
+   "in_top_ten": 201,
+   "median": 5.0,
+   "p05": 2.0,
+   "p95": 30.0,
+   "best": 1,
+   "worst": 59
+  },
+  {
+   "id": "322130/US",
+   "name": "Cardboard",
+   "on_worst_layer": true,
+   "in_top_ten": 207,
+   "median": 8.0,
+   "p05": 5.0,
+   "p95": 13.0,
+   "best": 5,
+   "worst": 19
+  },
+  {
+   "id": "322120/US",
+   "name": "Paper",
+   "on_worst_layer": true,
+   "in_top_ten": 173,
+   "median": 9.0,
+   "p05": 6.0,
+   "p95": 15.0,
+   "best": 5,
+   "worst": 23
+  },
+  {
+   "id": "327310/US",
+   "name": "Cement",
+   "on_worst_layer": true,
+   "in_top_ten": 139,
+   "median": 9.0,
+   "p05": 1.0,
+   "p95": 54.0,
+   "best": 1,
+   "worst": 94
+  },
+  {
+   "id": "111900/US",
+   "name": "Tobacco, cotton, sugarcane, peanuts, sugar beets, herbs and spices, and other crops",
+   "on_worst_layer": true,
+   "in_top_ten": 139,
+   "median": 10.0,
+   "p05": 5.0,
+   "p95": 18.0,
+   "best": 4,
+   "worst": 24
+  },
+  {
+   "id": "562212/US",
+   "name": "Solid waste landfilling",
+   "on_worst_layer": true,
+   "in_top_ten": 128,
+   "median": 10.0,
+   "p05": 4.0,
+   "p95": 30.299999999999983,
+   "best": 2,
+   "worst": 61
+  },
+  {
+   "id": "325190/US",
+   "name": "Other basic organic chemicals",
+   "on_worst_layer": true,
+   "in_top_ten": 113,
+   "median": 11.0,
+   "p05": 5.0,
+   "p95": 17.0,
+   "best": 4,
+   "worst": 20
+  },
+  {
+   "id": "112300/US",
+   "name": "Poultry farms",
+   "on_worst_layer": true,
+   "in_top_ten": 108,
+   "median": 12.0,
+   "p05": 6.0,
+   "p95": 23.0,
+   "best": 4,
+   "worst": 30
+  },
+  {
+   "id": "112120/US",
+   "name": "Dairies",
+   "on_worst_layer": true,
+   "in_top_ten": 75,
+   "median": 13.0,
+   "p05": 6.0,
+   "p95": 25.599999999999966,
+   "best": 4,
+   "worst": 34
+  },
+  {
+   "id": "1121A0/US",
+   "name": "Cattle ranches and feedlots",
+   "on_worst_layer": true,
+   "in_top_ten": 81,
+   "median": 14.0,
+   "p05": 5.0,
+   "p95": 30.0,
+   "best": 2,
+   "worst": 65
+  },
+  {
+   "id": "327320/US",
+   "name": "Ready-mix concrete",
+   "on_worst_layer": true,
+   "in_top_ten": 57,
+   "median": 14.0,
+   "p05": 8.0,
+   "p95": 33.0,
+   "best": 6,
+   "worst": 54
+  },
+  {
+   "id": "2122A0/US",
+   "name": "Iron, gold, silver, and other metal ores",
+   "on_worst_layer": true,
+   "in_top_ten": 29,
+   "median": 16.0,
+   "p05": 9.0,
+   "p95": 46.29999999999998,
+   "best": 5,
+   "worst": 76
+  },
+  {
+   "id": "311119/US",
+   "name": "Other animal food",
+   "on_worst_layer": true,
+   "in_top_ten": 42,
+   "median": 17.0,
+   "p05": 8.0,
+   "p95": 32.0,
+   "best": 6,
+   "worst": 42
+  },
+  {
+   "id": "111200/US",
+   "name": "Fresh vegetables, melons, and potatoes",
+   "on_worst_layer": true,
+   "in_top_ten": 39,
+   "median": 20.0,
+   "p05": 7.0,
+   "p95": 31.0,
+   "best": 2,
+   "worst": 53
+  },
+  {
+   "id": "1111A0/US",
+   "name": "Fresh soybeans, canola, flaxseeds, and other oilseeds",
+   "on_worst_layer": true,
+   "in_top_ten": 1,
+   "median": 24.0,
+   "p05": 14.0,
+   "p95": 43.0,
+   "best": 10,
+   "worst": 54
+  },
+  {
+   "id": "325120/US",
+   "name": "Compressed Gases",
+   "on_worst_layer": true,
+   "in_top_ten": 2,
+   "median": 27.0,
+   "p05": 16.0,
+   "p95": 48.0,
+   "best": 10,
+   "worst": 57
+  },
+  {
+   "id": "327992/US",
+   "name": "Ground or treated minerals and earth",
+   "on_worst_layer": true,
+   "in_top_ten": 6,
+   "median": 29.0,
+   "p05": 13.0,
+   "p95": 79.29999999999998,
+   "best": 7,
+   "worst": 101
+  },
+  {
+   "id": "311410/US",
+   "name": "Frozen food",
+   "on_worst_layer": false,
+   "in_top_ten": 4,
+   "median": 31.0,
+   "p05": 13.0,
+   "p95": 53.29999999999998,
+   "best": 8,
+   "worst": 69
+  },
+  {
+   "id": "31161A/US",
+   "name": "Packaged meat (except poultry)",
+   "on_worst_layer": false,
+   "in_top_ten": 5,
+   "median": 32.0,
+   "p05": 12.0,
+   "p95": 58.0,
+   "best": 7,
+   "worst": 90
+  },
+  {
+   "id": "311990/US",
+   "name": "All other foods",
+   "on_worst_layer": false,
+   "in_top_ten": 2,
+   "median": 51.0,
+   "p05": 20.0,
+   "p95": 75.29999999999998,
+   "best": 10,
+   "worst": 92
+  },
+  {
+   "id": "562213/US",
+   "name": "Solid waste combustors and incinerators",
+   "on_worst_layer": false,
+   "in_top_ten": 4,
+   "median": 52.0,
+   "p05": 14.0,
+   "p95": 111.59999999999997,
+   "best": 6,
+   "worst": 161
+  }
+ ],
+ "swap": {
+  "from": "US DSR",
+  "to": "IL DSR",
+  "entrants": [
+   "Cement",
+   "Cattle ranches and feedlots",
+   "Dairies"
+  ],
+  "leavers": [
+   "Cardboard",
+   "Paper",
+   "Other basic organic chemicals"
+  ],
+  "importance_moved_points": [
+   -0.31,
+   -2.72,
+   18.86,
+   -3.56,
+   4.06,
+   -3.95,
+   -8.1,
+   -4.29
+  ],
+  "entrant_advantage": [
+   0.1376,
+   0.154,
+   0.1376,
+   -0.3112,
+   0.0016,
+   -0.1769,
+   -0.0066,
+   -0.3931
+  ],
+  "contribution_points": [
+   -0.042,
+   -0.419,
+   2.595,
+   1.107,
+   0.007,
+   0.698,
+   0.053,
+   1.685
+  ],
+  "gap_from": -2.351,
+  "gap_to": 3.333,
+  "positions": [
+   {
+    "name": "Wood pulp",
+    "us": 1,
+    "il": 3
+   },
+   {
+    "name": "Corn products",
+    "us": 2,
+    "il": 2
+   },
+   {
+    "name": "Fresh wheat, corn, rice, and other grains",
+    "us": 3,
+    "il": 1
+   },
+   {
+    "name": "Flours and malts",
+    "us": 4,
+    "il": 4
+   },
+   {
+    "name": "Lime and gypsum products",
+    "us": 5,
+    "il": 6
+   },
+   {
+    "name": "Cardboard",
+    "us": 6,
+    "il": 11
+   },
+   {
+    "name": "Paper",
+    "us": 7,
+    "il": 12
+   },
+   {
+    "name": "Tobacco, cotton, sugarcane, peanuts, sugar beets, herbs and spices, and other crops",
+    "us": 8,
+    "il": 9
+   },
+   {
+    "name": "Other basic organic chemicals",
+    "us": 9,
+    "il": 16
+   },
+   {
+    "name": "Poultry farms",
+    "us": 10,
+    "il": 7
+   },
+   {
+    "name": "Solid waste landfilling",
+    "us": 11,
+    "il": 17
+   },
+   {
+    "name": "Cement",
+    "us": 12,
+    "il": 10
+   },
+   {
+    "name": "Cattle ranches and feedlots",
+    "us": 13,
+    "il": 5
+   },
+   {
+    "name": "Dairies",
+    "us": 14,
+    "il": 8
+   },
+   {
+    "name": "Ready-mix concrete",
+    "us": 15,
+    "il": 21
+   },
+   {
+    "name": "Other animal food",
+    "us": 16,
+    "il": 14
+   },
+   {
+    "name": "Vegetable oils and by-products",
+    "us": 21,
+    "il": 13
+   },
+   {
+    "name": "Packaged meat (except poultry)",
+    "us": 30,
+    "il": 15
+   }
+  ]
+ },
+ "drivers": {
+  "pool_size": 25,
+  "commodities": [
+   {
+    "id": "322130/US",
+    "name": "Cardboard",
+    "in_top_ten": 207,
+    "correlation": [
+     -0.203,
+     -0.106,
+     0.008,
+     0.055,
+     0.224,
+     -0.381,
+     0.126,
+     0.448
+    ],
+    "percentile_in_pool": [
+     33.3,
+     25.0,
+     37.5,
+     66.7,
+     75.0,
+     33.3,
+     58.3,
+     62.5
+    ],
+    "enters_vs_us": 0,
+    "leaves_vs_us": 48
+   },
+   {
+    "id": "327400/US",
+    "name": "Lime and gypsum products",
+    "in_top_ten": 201,
+    "correlation": [
+     0.139,
+     0.36,
+     0.029,
+     -0.525,
+     0.338,
+     -0.575,
+     0.23,
+     0.299
+    ],
+    "percentile_in_pool": [
+     87.5,
+     75.0,
+     45.8,
+     16.7,
+     95.8,
+     25.0,
+     83.3,
+     95.8
+    ],
+    "enters_vs_us": 67,
+    "leaves_vs_us": 19
+   },
+   {
+    "id": "322120/US",
+    "name": "Paper",
+    "in_top_ten": 173,
+    "correlation": [
+     -0.128,
+     -0.158,
+     -0.352,
+     0.142,
+     0.001,
+     -0.095,
+     0.315,
+     0.454
+    ],
+    "percentile_in_pool": [
+     20.8,
+     29.2,
+     16.7,
+     70.8,
+     70.8,
+     37.5,
+     75.0,
+     58.3
+    ],
+    "enters_vs_us": 30,
+    "leaves_vs_us": 61
+   },
+   {
+    "id": "111900/US",
+    "name": "Tobacco, cotton, sugarcane, peanuts, sugar beets, herbs and spices, and other crops",
+    "in_top_ten": 139,
+    "correlation": [
+     -0.039,
+     -0.117,
+     0.052,
+     -0.259,
+     -0.449,
+     0.625,
+     0.028,
+     -0.042
+    ],
+    "percentile_in_pool": [
+     37.5,
+     37.5,
+     100.0,
+     25.0,
+     12.5,
+     91.7,
+     50.0,
+     45.8
+    ],
+    "enters_vs_us": 43,
+    "leaves_vs_us": 57
+   },
+   {
+    "id": "327310/US",
+    "name": "Cement",
+    "in_top_ten": 139,
+    "correlation": [
+     -0.02,
+     0.128,
+     0.286,
+     -0.032,
+     0.24,
+     -0.797,
+     0.203,
+     0.229
+    ],
+    "percentile_in_pool": [
+     95.8,
+     83.3,
+     75.0,
+     54.2,
+     100.0,
+     4.2,
+     95.8,
+     100.0
+    ],
+    "enters_vs_us": 51,
+    "leaves_vs_us": 65
+   },
+   {
+    "id": "562212/US",
+    "name": "Solid waste landfilling",
+    "in_top_ten": 128,
+    "correlation": [
+     0.125,
+     0.087,
+     -0.186,
+     0.037,
+     -0.015,
+     -0.594,
+     0.366,
+     0.571
+    ],
+    "percentile_in_pool": [
+     100.0,
+     16.7,
+     33.3,
+     62.5,
+     79.2,
+     16.7,
+     91.7,
+     91.7
+    ],
+    "enters_vs_us": 100,
+    "leaves_vs_us": 23
+   },
+   {
+    "id": "325190/US",
+    "name": "Other basic organic chemicals",
+    "in_top_ten": 113,
+    "correlation": [
+     -0.052,
+     -0.344,
+     -0.26,
+     0.457,
+     -0.341,
+     0.572,
+     -0.196,
+     0.009
+    ],
+    "percentile_in_pool": [
+     50.0,
+     8.3,
+     29.2,
+     91.7,
+     41.7,
+     50.0,
+     37.5,
+     50.0
+    ],
+    "enters_vs_us": 0,
+    "leaves_vs_us": 142
+   },
+   {
+    "id": "112300/US",
+    "name": "Poultry farms",
+    "in_top_ten": 108,
+    "correlation": [
+     -0.175,
+     -0.025,
+     0.245,
+     -0.037,
+     0.066,
+     0.486,
+     -0.342,
+     -0.591
+    ],
+    "percentile_in_pool": [
+     41.7,
+     91.7,
+     62.5,
+     45.8,
+     33.3,
+     62.5,
+     29.2,
+     25.0
+    ],
+    "enters_vs_us": 44,
+    "leaves_vs_us": 89
+   },
+   {
+    "id": "1121A0/US",
+    "name": "Cattle ranches and feedlots",
+    "in_top_ten": 81,
+    "correlation": [
+     0.046,
+     0.252,
+     0.333,
+     -0.364,
+     0.246,
+     -0.007,
+     -0.149,
+     -0.525
+    ],
+    "percentile_in_pool": [
+     91.7,
+     100.0,
+     95.8,
+     12.5,
+     54.2,
+     54.2,
+     45.8,
+     12.5
+    ],
+    "enters_vs_us": 81,
+    "leaves_vs_us": 0
+   },
+   {
+    "id": "112120/US",
+    "name": "Dairies",
+    "in_top_ten": 75,
+    "correlation": [
+     0.152,
+     0.169,
+     0.127,
+     -0.116,
+     0.088,
+     0.279,
+     -0.333,
+     -0.587
+    ],
+    "percentile_in_pool": [
+     83.3,
+     95.8,
+     66.7,
+     29.2,
+     37.5,
+     58.3,
+     25.0,
+     16.7
+    ],
+    "enters_vs_us": 57,
+    "leaves_vs_us": 33
+   },
+   {
+    "id": "327320/US",
+    "name": "Ready-mix concrete",
+    "in_top_ten": 57,
+    "correlation": [
+     0.185,
+     0.129,
+     -0.232,
+     -0.221,
+     0.195,
+     -0.433,
+     0.263,
+     0.429
+    ],
+    "percentile_in_pool": [
+     54.2,
+     12.5,
+     8.3,
+     33.3,
+     83.3,
+     20.8,
+     66.7,
+     79.2
+    ],
+    "enters_vs_us": 57,
+    "leaves_vs_us": 0
+   },
+   {
+    "id": "311119/US",
+    "name": "Other animal food",
+    "in_top_ten": 42,
+    "correlation": [
+     -0.043,
+     -0.102,
+     -0.057,
+     0.322,
+     -0.199,
+     0.523,
+     -0.249,
+     -0.464
+    ],
+    "percentile_in_pool": [
+     29.2,
+     50.0,
+     58.3,
+     58.3,
+     20.8,
+     83.3,
+     20.8,
+     20.8
+    ],
+    "enters_vs_us": 22,
+    "leaves_vs_us": 31
+   },
+   {
+    "id": "111200/US",
+    "name": "Fresh vegetables, melons, and potatoes",
+    "in_top_ten": 39,
+    "correlation": [
+     -0.119,
+     -0.301,
+     -0.087,
+     0.502,
+     -0.333,
+     0.554,
+     -0.254,
+     -0.204
+    ],
+    "percentile_in_pool": [
+     8.3,
+     58.3,
+     25.0,
+     100.0,
+     16.7,
+     100.0,
+     16.7,
+     37.5
+    ],
+    "enters_vs_us": 24,
+    "leaves_vs_us": 36
+   },
+   {
+    "id": "2122A0/US",
+    "name": "Iron, gold, silver, and other metal ores",
+    "in_top_ten": 29,
+    "correlation": [
+     0.023,
+     -0.077,
+     0.097,
+     0.019,
+     0.096,
+     -0.427,
+     0.12,
+     0.318
+    ],
+    "percentile_in_pool": [
+     45.8,
+     4.2,
+     50.0,
+     37.5,
+     62.5,
+     12.5,
+     70.8,
+     83.3
+    ],
+    "enters_vs_us": 29,
+    "leaves_vs_us": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,8219 @@
+{
+ "criteria": [
+  "climate",
+  "acidification",
+  "particulate",
+  "ozone",
+  "smog",
+  "ecotoxicity",
+  "cancer",
+  "noncancer"
+ ],
+ "ids": [
+  "CAISO",
+  "ERCOT",
+  "ISO-NE",
+  "MISO",
+  "NYISO",
+  "Northwest",
+  "PJM",
+  "SPP",
+  "Southeast",
+  "Southwest"
+ ],
+ "dominated_by": {
+  "CAISO": [],
+  "ERCOT": [],
+  "ISO-NE": [],
+  "MISO": [
+   "CAISO",
+   "ERCOT"
+  ],
+  "NYISO": [],
+  "Northwest": [],
+  "PJM": [
+   "CAISO"
+  ],
+  "SPP": [],
+  "Southeast": [
+   "NYISO"
+  ],
+  "Southwest": [
+   "CAISO"
+  ]
+ },
+ "votes": {
+  "CAISO|Northwest": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   -1,
+   -1,
+   -1
+  ]
+ },
+ "profiles": [
+  {
+   "geography": "US",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 34.84,
+   "margins": {
+    "CAISO|Northwest": 30.33
+   }
+  },
+  {
+   "geography": "AK",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 8,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 6,
+    "Southwest": 7
+   },
+   "toxicity_points": 40.19,
+   "margins": {
+    "CAISO|Northwest": 19.63
+   }
+  },
+  {
+   "geography": "AL",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 38.22,
+   "margins": {
+    "CAISO|Northwest": 23.56
+   }
+  },
+  {
+   "geography": "AR",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 50.4,
+   "margins": {
+    "CAISO|Northwest": -0.81
+   }
+  },
+  {
+   "geography": "AZ",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 51.12,
+   "margins": {
+    "CAISO|Northwest": -2.23
+   }
+  },
+  {
+   "geography": "CA",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 12.52,
+   "margins": {
+    "CAISO|Northwest": 74.95
+   }
+  },
+  {
+   "geography": "CO",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 2,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 1,
+    "Northwest": 8,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "toxicity_points": 10.7,
+   "margins": {
+    "CAISO|Northwest": 78.61
+   }
+  },
+  {
+   "geography": "CT",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 8,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 7
+   },
+   "toxicity_points": 59.34,
+   "margins": {
+    "CAISO|Northwest": -18.69
+   }
+  },
+  {
+   "geography": "DE",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 18.63,
+   "margins": {
+    "CAISO|Northwest": 62.75
+   }
+  },
+  {
+   "geography": "FL",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 32.28,
+   "margins": {
+    "CAISO|Northwest": 35.44
+   }
+  },
+  {
+   "geography": "GA",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.39,
+   "margins": {
+    "CAISO|Northwest": 15.22
+   }
+  },
+  {
+   "geography": "HI",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 5,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 45.33,
+   "margins": {
+    "CAISO|Northwest": 9.35
+   }
+  },
+  {
+   "geography": "IA",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 43.49,
+   "margins": {
+    "CAISO|Northwest": 13.02
+   }
+  },
+  {
+   "geography": "ID",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "toxicity_points": 39.85,
+   "margins": {
+    "CAISO|Northwest": 20.31
+   }
+  },
+  {
+   "geography": "IL",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 8,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "toxicity_points": 17.58,
+   "margins": {
+    "CAISO|Northwest": 64.84
+   }
+  },
+  {
+   "geography": "IN",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 7
+   },
+   "toxicity_points": 59.0,
+   "margins": {
+    "CAISO|Northwest": -18.01
+   }
+  },
+  {
+   "geography": "KS",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 26.82,
+   "margins": {
+    "CAISO|Northwest": 46.35
+   }
+  },
+  {
+   "geography": "KY",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.03,
+   "margins": {
+    "CAISO|Northwest": 15.95
+   }
+  },
+  {
+   "geography": "LA",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 33.27,
+   "margins": {
+    "CAISO|Northwest": 33.45
+   }
+  },
+  {
+   "geography": "MA",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 5,
+    "ISO-NE": 9,
+    "MISO": 8,
+    "NYISO": 1,
+    "Northwest": 10,
+    "PJM": 4,
+    "SPP": 7,
+    "Southeast": 3,
+    "Southwest": 6
+   },
+   "promethee": {
+    "CAISO": 2,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 1,
+    "Northwest": 8,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "toxicity_points": 12.6,
+   "margins": {
+    "CAISO|Northwest": 74.79
+   }
+  },
+  {
+   "geography": "MD",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.75,
+   "margins": {
+    "CAISO|Northwest": 40.51
+   }
+  },
+  {
+   "geography": "ME",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "toxicity_points": 36.72,
+   "margins": {
+    "CAISO|Northwest": 26.55
+   }
+  },
+  {
+   "geography": "MI",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 28.21,
+   "margins": {
+    "CAISO|Northwest": 43.57
+   }
+  },
+  {
+   "geography": "MN",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 17.4,
+   "margins": {
+    "CAISO|Northwest": 65.2
+   }
+  },
+  {
+   "geography": "MO",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 58.02,
+   "margins": {
+    "CAISO|Northwest": -16.04
+   }
+  },
+  {
+   "geography": "MS",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.31,
+   "margins": {
+    "CAISO|Northwest": 15.38
+   }
+  },
+  {
+   "geography": "MT",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 26.13,
+   "margins": {
+    "CAISO|Northwest": 47.74
+   }
+  },
+  {
+   "geography": "NC",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 41.32,
+   "margins": {
+    "CAISO|Northwest": 17.36
+   }
+  },
+  {
+   "geography": "ND",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 58.04,
+   "margins": {
+    "CAISO|Northwest": -16.09
+   }
+  },
+  {
+   "geography": "NE",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "toxicity_points": 35.15,
+   "margins": {
+    "CAISO|Northwest": 29.69
+   }
+  },
+  {
+   "geography": "NH",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 8,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 7
+   },
+   "toxicity_points": 56.88,
+   "margins": {
+    "CAISO|Northwest": -13.76
+   }
+  },
+  {
+   "geography": "NJ",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 26.48,
+   "margins": {
+    "CAISO|Northwest": 47.03
+   }
+  },
+  {
+   "geography": "NM",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 21.84,
+   "margins": {
+    "CAISO|Northwest": 56.32
+   }
+  },
+  {
+   "geography": "NV",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 9.34,
+   "margins": {
+    "CAISO|Northwest": 81.31
+   }
+  },
+  {
+   "geography": "NY",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 7,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 4,
+    "Southeast": 8,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 46.91,
+   "margins": {
+    "CAISO|Northwest": 6.17
+   }
+  },
+  {
+   "geography": "OH",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 8,
+    "MISO": 7,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 10,
+    "SPP": 6,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 44.64,
+   "margins": {
+    "CAISO|Northwest": 10.73
+   }
+  },
+  {
+   "geography": "OK",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.04,
+   "margins": {
+    "CAISO|Northwest": 15.92
+   }
+  },
+  {
+   "geography": "OR",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 39.8,
+   "margins": {
+    "CAISO|Northwest": 20.4
+   }
+  },
+  {
+   "geography": "PA",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 39.72,
+   "margins": {
+    "CAISO|Northwest": 20.56
+   }
+  },
+  {
+   "geography": "RI",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 23.23,
+   "margins": {
+    "CAISO|Northwest": 53.55
+   }
+  },
+  {
+   "geography": "SC",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 9,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 44.93,
+   "margins": {
+    "CAISO|Northwest": 10.14
+   }
+  },
+  {
+   "geography": "SD",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 37.43,
+   "margins": {
+    "CAISO|Northwest": 25.14
+   }
+  },
+  {
+   "geography": "TN",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 33.58,
+   "margins": {
+    "CAISO|Northwest": 32.83
+   }
+  },
+  {
+   "geography": "TX",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 47.48,
+   "margins": {
+    "CAISO|Northwest": 5.03
+   }
+  },
+  {
+   "geography": "UT",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 50.7,
+   "margins": {
+    "CAISO|Northwest": -1.4
+   }
+  },
+  {
+   "geography": "VA",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.84,
+   "margins": {
+    "CAISO|Northwest": 36.32
+   }
+  },
+  {
+   "geography": "VT",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 4,
+    "SPP": 10,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 3,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.59,
+   "margins": {
+    "CAISO|Northwest": 36.82
+   }
+  },
+  {
+   "geography": "WA",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 51.05,
+   "margins": {
+    "CAISO|Northwest": -2.1
+   }
+  },
+  {
+   "geography": "WI",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 38.07,
+   "margins": {
+    "CAISO|Northwest": 23.86
+   }
+  },
+  {
+   "geography": "WV",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 60.23,
+   "margins": {
+    "CAISO|Northwest": -20.45
+   }
+  },
+  {
+   "geography": "WY",
+   "objective": "ED",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.28,
+   "margins": {
+    "CAISO|Northwest": 41.44
+   }
+  },
+  {
+   "geography": "US",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 37.84,
+   "margins": {
+    "CAISO|Northwest": 24.33
+   }
+  },
+  {
+   "geography": "AK",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 5,
+    "Southwest": 7
+   },
+   "toxicity_points": 36.12,
+   "margins": {
+    "CAISO|Northwest": 27.76
+   }
+  },
+  {
+   "geography": "AL",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 40.06,
+   "margins": {
+    "CAISO|Northwest": 19.88
+   }
+  },
+  {
+   "geography": "AR",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 51.09,
+   "margins": {
+    "CAISO|Northwest": -2.18
+   }
+  },
+  {
+   "geography": "AZ",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 53.81,
+   "margins": {
+    "CAISO|Northwest": -7.61
+   }
+  },
+  {
+   "geography": "CA",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 15.43,
+   "margins": {
+    "CAISO|Northwest": 69.15
+   }
+  },
+  {
+   "geography": "CO",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 8,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "toxicity_points": 12.21,
+   "margins": {
+    "CAISO|Northwest": 75.58
+   }
+  },
+  {
+   "geography": "CT",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 2,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 8,
+    "NYISO": 6,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 7
+   },
+   "toxicity_points": 60.73,
+   "margins": {
+    "CAISO|Northwest": -21.46
+   }
+  },
+  {
+   "geography": "DE",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 22.55,
+   "margins": {
+    "CAISO|Northwest": 54.9
+   }
+  },
+  {
+   "geography": "FL",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 33.96,
+   "margins": {
+    "CAISO|Northwest": 32.09
+   }
+  },
+  {
+   "geography": "GA",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 43.85,
+   "margins": {
+    "CAISO|Northwest": 12.3
+   }
+  },
+  {
+   "geography": "HI",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "toxicity_points": 44.62,
+   "margins": {
+    "CAISO|Northwest": 10.76
+   }
+  },
+  {
+   "geography": "IA",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 44.29,
+   "margins": {
+    "CAISO|Northwest": 11.43
+   }
+  },
+  {
+   "geography": "ID",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.39,
+   "margins": {
+    "CAISO|Northwest": 15.21
+   }
+  },
+  {
+   "geography": "IL",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 9,
+    "MISO": 8,
+    "NYISO": 2,
+    "Northwest": 10,
+    "PJM": 4,
+    "SPP": 7,
+    "Southeast": 3,
+    "Southwest": 6
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 8,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "toxicity_points": 21.5,
+   "margins": {
+    "CAISO|Northwest": 56.99
+   }
+  },
+  {
+   "geography": "IN",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 59.91,
+   "margins": {
+    "CAISO|Northwest": -19.82
+   }
+  },
+  {
+   "geography": "KS",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.03,
+   "margins": {
+    "CAISO|Northwest": 37.95
+   }
+  },
+  {
+   "geography": "KY",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 9,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 45.72,
+   "margins": {
+    "CAISO|Northwest": 8.56
+   }
+  },
+  {
+   "geography": "LA",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 35.64,
+   "margins": {
+    "CAISO|Northwest": 28.72
+   }
+  },
+  {
+   "geography": "MA",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 5,
+    "ISO-NE": 9,
+    "MISO": 8,
+    "NYISO": 1,
+    "Northwest": 10,
+    "PJM": 4,
+    "SPP": 7,
+    "Southeast": 3,
+    "Southwest": 6
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 8,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "toxicity_points": 19.47,
+   "margins": {
+    "CAISO|Northwest": 61.07
+   }
+  },
+  {
+   "geography": "MD",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 36.48,
+   "margins": {
+    "CAISO|Northwest": 27.03
+   }
+  },
+  {
+   "geography": "ME",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 40.44,
+   "margins": {
+    "CAISO|Northwest": 19.12
+   }
+  },
+  {
+   "geography": "MI",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.98,
+   "margins": {
+    "CAISO|Northwest": 36.05
+   }
+  },
+  {
+   "geography": "MN",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 19.88,
+   "margins": {
+    "CAISO|Northwest": 60.23
+   }
+  },
+  {
+   "geography": "MO",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 58.17,
+   "margins": {
+    "CAISO|Northwest": -16.34
+   }
+  },
+  {
+   "geography": "MS",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.71,
+   "margins": {
+    "CAISO|Northwest": 14.58
+   }
+  },
+  {
+   "geography": "MT",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 30.19,
+   "margins": {
+    "CAISO|Northwest": 39.61
+   }
+  },
+  {
+   "geography": "NC",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 43.31,
+   "margins": {
+    "CAISO|Northwest": 13.38
+   }
+  },
+  {
+   "geography": "ND",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 58.73,
+   "margins": {
+    "CAISO|Northwest": -17.47
+   }
+  },
+  {
+   "geography": "NE",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 37.73,
+   "margins": {
+    "CAISO|Northwest": 24.55
+   }
+  },
+  {
+   "geography": "NH",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 2,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 8,
+    "NYISO": 6,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 7
+   },
+   "toxicity_points": 59.74,
+   "margins": {
+    "CAISO|Northwest": -19.48
+   }
+  },
+  {
+   "geography": "NJ",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.19,
+   "margins": {
+    "CAISO|Northwest": 37.61
+   }
+  },
+  {
+   "geography": "NM",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 25.36,
+   "margins": {
+    "CAISO|Northwest": 49.28
+   }
+  },
+  {
+   "geography": "NV",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 12.7,
+   "margins": {
+    "CAISO|Northwest": 74.61
+   }
+  },
+  {
+   "geography": "NY",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 4,
+    "MISO": 9,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 52.12,
+   "margins": {
+    "CAISO|Northwest": -4.23
+   }
+  },
+  {
+   "geography": "OH",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 9,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 46.76,
+   "margins": {
+    "CAISO|Northwest": 6.48
+   }
+  },
+  {
+   "geography": "OK",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 45.28,
+   "margins": {
+    "CAISO|Northwest": 9.43
+   }
+  },
+  {
+   "geography": "OR",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 40.83,
+   "margins": {
+    "CAISO|Northwest": 18.34
+   }
+  },
+  {
+   "geography": "PA",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.68,
+   "margins": {
+    "CAISO|Northwest": 14.64
+   }
+  },
+  {
+   "geography": "RI",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 33.46,
+   "margins": {
+    "CAISO|Northwest": 33.09
+   }
+  },
+  {
+   "geography": "SC",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 48.15,
+   "margins": {
+    "CAISO|Northwest": 3.7
+   }
+  },
+  {
+   "geography": "SD",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 41.36,
+   "margins": {
+    "CAISO|Northwest": 17.28
+   }
+  },
+  {
+   "geography": "TN",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 36.65,
+   "margins": {
+    "CAISO|Northwest": 26.7
+   }
+  },
+  {
+   "geography": "TX",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 49.31,
+   "margins": {
+    "CAISO|Northwest": 1.38
+   }
+  },
+  {
+   "geography": "UT",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 51.8,
+   "margins": {
+    "CAISO|Northwest": -3.59
+   }
+  },
+  {
+   "geography": "VA",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 35.58,
+   "margins": {
+    "CAISO|Northwest": 28.83
+   }
+  },
+  {
+   "geography": "VT",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 4,
+    "SPP": 10,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.38,
+   "margins": {
+    "CAISO|Northwest": 41.24
+   }
+  },
+  {
+   "geography": "WA",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 52.77,
+   "margins": {
+    "CAISO|Northwest": -5.54
+   }
+  },
+  {
+   "geography": "WI",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.75,
+   "margins": {
+    "CAISO|Northwest": 14.5
+   }
+  },
+  {
+   "geography": "WV",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 59.11,
+   "margins": {
+    "CAISO|Northwest": -18.21
+   }
+  },
+  {
+   "geography": "WY",
+   "objective": "DSR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.67,
+   "margins": {
+    "CAISO|Northwest": 36.66
+   }
+  },
+  {
+   "geography": "US",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.76,
+   "margins": {
+    "CAISO|Northwest": 40.47
+   }
+  },
+  {
+   "geography": "AK",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 6,
+    "Northwest": 3,
+    "PJM": 2,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 3,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "toxicity_points": 21.66,
+   "margins": {
+    "CAISO|Northwest": 56.68
+   }
+  },
+  {
+   "geography": "AL",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 34.17,
+   "margins": {
+    "CAISO|Northwest": 31.65
+   }
+  },
+  {
+   "geography": "AR",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 24.5,
+   "margins": {
+    "CAISO|Northwest": 51.0
+   }
+  },
+  {
+   "geography": "AZ",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "toxicity_points": 35.32,
+   "margins": {
+    "CAISO|Northwest": 29.35
+   }
+  },
+  {
+   "geography": "CA",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 21.88,
+   "margins": {
+    "CAISO|Northwest": 56.24
+   }
+  },
+  {
+   "geography": "CO",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 23.15,
+   "margins": {
+    "CAISO|Northwest": 53.71
+   }
+  },
+  {
+   "geography": "CT",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 25.54,
+   "margins": {
+    "CAISO|Northwest": 48.91
+   }
+  },
+  {
+   "geography": "DE",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 23.78,
+   "margins": {
+    "CAISO|Northwest": 52.44
+   }
+  },
+  {
+   "geography": "FL",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 24.63,
+   "margins": {
+    "CAISO|Northwest": 50.73
+   }
+  },
+  {
+   "geography": "GA",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 7
+   },
+   "toxicity_points": 34.08,
+   "margins": {
+    "CAISO|Northwest": 31.84
+   }
+  },
+  {
+   "geography": "HI",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 5
+   },
+   "toxicity_points": 38.61,
+   "margins": {
+    "CAISO|Northwest": 22.78
+   }
+  },
+  {
+   "geography": "IA",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 33.89,
+   "margins": {
+    "CAISO|Northwest": 32.21
+   }
+  },
+  {
+   "geography": "ID",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 9
+   },
+   "toxicity_points": 38.61,
+   "margins": {
+    "CAISO|Northwest": 22.77
+   }
+  },
+  {
+   "geography": "IL",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 30.6,
+   "margins": {
+    "CAISO|Northwest": 38.81
+   }
+  },
+  {
+   "geography": "IN",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 28.48,
+   "margins": {
+    "CAISO|Northwest": 43.04
+   }
+  },
+  {
+   "geography": "KS",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 38.61,
+   "margins": {
+    "CAISO|Northwest": 22.79
+   }
+  },
+  {
+   "geography": "KY",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 5,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "toxicity_points": 39.51,
+   "margins": {
+    "CAISO|Northwest": 20.97
+   }
+  },
+  {
+   "geography": "LA",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 35.43,
+   "margins": {
+    "CAISO|Northwest": 29.15
+   }
+  },
+  {
+   "geography": "MA",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 25.29,
+   "margins": {
+    "CAISO|Northwest": 49.42
+   }
+  },
+  {
+   "geography": "MD",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.0,
+   "margins": {
+    "CAISO|Northwest": 42.0
+   }
+  },
+  {
+   "geography": "ME",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "toxicity_points": 28.52,
+   "margins": {
+    "CAISO|Northwest": 42.96
+   }
+  },
+  {
+   "geography": "MI",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 39.47,
+   "margins": {
+    "CAISO|Northwest": 21.05
+   }
+  },
+  {
+   "geography": "MN",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 26.79,
+   "margins": {
+    "CAISO|Northwest": 46.42
+   }
+  },
+  {
+   "geography": "MO",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 9,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 8,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "toxicity_points": 45.71,
+   "margins": {
+    "CAISO|Northwest": 8.59
+   }
+  },
+  {
+   "geography": "MS",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 31.19,
+   "margins": {
+    "CAISO|Northwest": 37.62
+   }
+  },
+  {
+   "geography": "MT",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 35.84,
+   "margins": {
+    "CAISO|Northwest": 28.32
+   }
+  },
+  {
+   "geography": "NC",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 39.0,
+   "margins": {
+    "CAISO|Northwest": 21.99
+   }
+  },
+  {
+   "geography": "ND",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 6,
+    "Northwest": 3,
+    "PJM": 2,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "toxicity_points": 33.01,
+   "margins": {
+    "CAISO|Northwest": 33.97
+   }
+  },
+  {
+   "geography": "NE",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 26.38,
+   "margins": {
+    "CAISO|Northwest": 47.24
+   }
+  },
+  {
+   "geography": "NH",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 47.97,
+   "margins": {
+    "CAISO|Northwest": 4.06
+   }
+  },
+  {
+   "geography": "NJ",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 7
+   },
+   "toxicity_points": 38.2,
+   "margins": {
+    "CAISO|Northwest": 23.6
+   }
+  },
+  {
+   "geography": "NM",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.95,
+   "margins": {
+    "CAISO|Northwest": 36.1
+   }
+  },
+  {
+   "geography": "NV",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 8,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 3,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 8,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 3,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "toxicity_points": 13.24,
+   "margins": {
+    "CAISO|Northwest": 73.53
+   }
+  },
+  {
+   "geography": "NY",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 34.57,
+   "margins": {
+    "CAISO|Northwest": 30.87
+   }
+  },
+  {
+   "geography": "OH",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 38.57,
+   "margins": {
+    "CAISO|Northwest": 22.86
+   }
+  },
+  {
+   "geography": "OK",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.17,
+   "margins": {
+    "CAISO|Northwest": 15.67
+   }
+  },
+  {
+   "geography": "OR",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.98,
+   "margins": {
+    "CAISO|Northwest": 36.04
+   }
+  },
+  {
+   "geography": "PA",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 28.11,
+   "margins": {
+    "CAISO|Northwest": 43.77
+   }
+  },
+  {
+   "geography": "RI",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 30.55,
+   "margins": {
+    "CAISO|Northwest": 38.9
+   }
+  },
+  {
+   "geography": "SC",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 44.58,
+   "margins": {
+    "CAISO|Northwest": 10.84
+   }
+  },
+  {
+   "geography": "SD",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 44.62,
+   "margins": {
+    "CAISO|Northwest": 10.75
+   }
+  },
+  {
+   "geography": "TN",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 37.74,
+   "margins": {
+    "CAISO|Northwest": 24.53
+   }
+  },
+  {
+   "geography": "TX",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 46.87,
+   "margins": {
+    "CAISO|Northwest": 6.26
+   }
+  },
+  {
+   "geography": "UT",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 19.65,
+   "margins": {
+    "CAISO|Northwest": 60.69
+   }
+  },
+  {
+   "geography": "VA",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 18.42,
+   "margins": {
+    "CAISO|Northwest": 63.15
+   }
+  },
+  {
+   "geography": "VT",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 26.38,
+   "margins": {
+    "CAISO|Northwest": 47.25
+   }
+  },
+  {
+   "geography": "WA",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 7
+   },
+   "toxicity_points": 34.94,
+   "margins": {
+    "CAISO|Northwest": 30.11
+   }
+  },
+  {
+   "geography": "WI",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 39.85,
+   "margins": {
+    "CAISO|Northwest": 20.3
+   }
+  },
+  {
+   "geography": "WV",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 8,
+    "Southwest": 6
+   },
+   "toxicity_points": 39.61,
+   "margins": {
+    "CAISO|Northwest": 20.79
+   }
+  },
+  {
+   "geography": "WY",
+   "objective": "CVaR",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 8,
+    "SPP": 7,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "toxicity_points": 36.66,
+   "margins": {
+    "CAISO|Northwest": 26.68
+   }
+  },
+  {
+   "geography": "US",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 35.22,
+   "margins": {
+    "CAISO|Northwest": 29.55
+   }
+  },
+  {
+   "geography": "AK",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 8,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 6,
+    "Southwest": 7
+   },
+   "toxicity_points": 38.55,
+   "margins": {
+    "CAISO|Northwest": 22.9
+   }
+  },
+  {
+   "geography": "AL",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 38.93,
+   "margins": {
+    "CAISO|Northwest": 22.15
+   }
+  },
+  {
+   "geography": "AR",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 49.52,
+   "margins": {
+    "CAISO|Northwest": 0.96
+   }
+  },
+  {
+   "geography": "AZ",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 51.52,
+   "margins": {
+    "CAISO|Northwest": -3.04
+   }
+  },
+  {
+   "geography": "CA",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 13.45,
+   "margins": {
+    "CAISO|Northwest": 73.1
+   }
+  },
+  {
+   "geography": "CO",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 8,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "toxicity_points": 11.44,
+   "margins": {
+    "CAISO|Northwest": 77.11
+   }
+  },
+  {
+   "geography": "CT",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 8,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 7
+   },
+   "toxicity_points": 57.51,
+   "margins": {
+    "CAISO|Northwest": -15.01
+   }
+  },
+  {
+   "geography": "DE",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 19.59,
+   "margins": {
+    "CAISO|Northwest": 60.81
+   }
+  },
+  {
+   "geography": "FL",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 32.19,
+   "margins": {
+    "CAISO|Northwest": 35.61
+   }
+  },
+  {
+   "geography": "GA",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.76,
+   "margins": {
+    "CAISO|Northwest": 14.48
+   }
+  },
+  {
+   "geography": "HI",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "toxicity_points": 43.12,
+   "margins": {
+    "CAISO|Northwest": 13.75
+   }
+  },
+  {
+   "geography": "IA",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 43.68,
+   "margins": {
+    "CAISO|Northwest": 12.65
+   }
+  },
+  {
+   "geography": "ID",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 40.77,
+   "margins": {
+    "CAISO|Northwest": 18.45
+   }
+  },
+  {
+   "geography": "IL",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 18.98,
+   "margins": {
+    "CAISO|Northwest": 62.04
+   }
+  },
+  {
+   "geography": "IN",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 7
+   },
+   "toxicity_points": 57.13,
+   "margins": {
+    "CAISO|Northwest": -14.27
+   }
+  },
+  {
+   "geography": "KS",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.05,
+   "margins": {
+    "CAISO|Northwest": 41.91
+   }
+  },
+  {
+   "geography": "KY",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 41.81,
+   "margins": {
+    "CAISO|Northwest": 16.38
+   }
+  },
+  {
+   "geography": "LA",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 34.08,
+   "margins": {
+    "CAISO|Northwest": 31.85
+   }
+  },
+  {
+   "geography": "MA",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 5,
+    "ISO-NE": 9,
+    "MISO": 8,
+    "NYISO": 1,
+    "Northwest": 10,
+    "PJM": 4,
+    "SPP": 7,
+    "Southeast": 3,
+    "Southwest": 6
+   },
+   "promethee": {
+    "CAISO": 2,
+    "ERCOT": 5,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 1,
+    "Northwest": 8,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "toxicity_points": 14.22,
+   "margins": {
+    "CAISO|Northwest": 71.56
+   }
+  },
+  {
+   "geography": "MD",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.54,
+   "margins": {
+    "CAISO|Northwest": 36.93
+   }
+  },
+  {
+   "geography": "ME",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "toxicity_points": 37.39,
+   "margins": {
+    "CAISO|Northwest": 25.21
+   }
+  },
+  {
+   "geography": "MI",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.62,
+   "margins": {
+    "CAISO|Northwest": 40.75
+   }
+  },
+  {
+   "geography": "MN",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 18.32,
+   "margins": {
+    "CAISO|Northwest": 63.36
+   }
+  },
+  {
+   "geography": "MO",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 57.08,
+   "margins": {
+    "CAISO|Northwest": -14.15
+   }
+  },
+  {
+   "geography": "MS",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.64,
+   "margins": {
+    "CAISO|Northwest": 14.73
+   }
+  },
+  {
+   "geography": "MT",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 27.46,
+   "margins": {
+    "CAISO|Northwest": 45.07
+   }
+  },
+  {
+   "geography": "NC",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 41.82,
+   "margins": {
+    "CAISO|Northwest": 16.36
+   }
+  },
+  {
+   "geography": "ND",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 54.64,
+   "margins": {
+    "CAISO|Northwest": -9.29
+   }
+  },
+  {
+   "geography": "NE",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "toxicity_points": 35.72,
+   "margins": {
+    "CAISO|Northwest": 28.57
+   }
+  },
+  {
+   "geography": "NH",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 8,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 7
+   },
+   "toxicity_points": 57.46,
+   "margins": {
+    "CAISO|Northwest": -14.91
+   }
+  },
+  {
+   "geography": "NJ",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.12,
+   "margins": {
+    "CAISO|Northwest": 41.76
+   }
+  },
+  {
+   "geography": "NM",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 24.04,
+   "margins": {
+    "CAISO|Northwest": 51.91
+   }
+  },
+  {
+   "geography": "NV",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 7,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 3,
+    "Southwest": 8
+   },
+   "toxicity_points": 10.09,
+   "margins": {
+    "CAISO|Northwest": 79.82
+   }
+  },
+  {
+   "geography": "NY",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 48.27,
+   "margins": {
+    "CAISO|Northwest": 3.47
+   }
+  },
+  {
+   "geography": "OH",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 44.16,
+   "margins": {
+    "CAISO|Northwest": 11.69
+   }
+  },
+  {
+   "geography": "OK",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 43.07,
+   "margins": {
+    "CAISO|Northwest": 13.87
+   }
+  },
+  {
+   "geography": "OR",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 39.38,
+   "margins": {
+    "CAISO|Northwest": 21.24
+   }
+  },
+  {
+   "geography": "PA",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 40.05,
+   "margins": {
+    "CAISO|Northwest": 19.9
+   }
+  },
+  {
+   "geography": "RI",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 24.49,
+   "margins": {
+    "CAISO|Northwest": 51.03
+   }
+  },
+  {
+   "geography": "SC",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 9,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 45.7,
+   "margins": {
+    "CAISO|Northwest": 8.59
+   }
+  },
+  {
+   "geography": "SD",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 39.66,
+   "margins": {
+    "CAISO|Northwest": 20.69
+   }
+  },
+  {
+   "geography": "TN",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 34.81,
+   "margins": {
+    "CAISO|Northwest": 30.37
+   }
+  },
+  {
+   "geography": "TX",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 48.51,
+   "margins": {
+    "CAISO|Northwest": 2.98
+   }
+  },
+  {
+   "geography": "UT",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 50.08,
+   "margins": {
+    "CAISO|Northwest": -0.16
+   }
+  },
+  {
+   "geography": "VA",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 33.03,
+   "margins": {
+    "CAISO|Northwest": 33.94
+   }
+  },
+  {
+   "geography": "VT",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 2,
+    "ERCOT": 7,
+    "ISO-NE": 1,
+    "MISO": 9,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 10,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 3,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.9,
+   "margins": {
+    "CAISO|Northwest": 36.2
+   }
+  },
+  {
+   "geography": "WA",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 49.47,
+   "margins": {
+    "CAISO|Northwest": 1.05
+   }
+  },
+  {
+   "geography": "WI",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 38.79,
+   "margins": {
+    "CAISO|Northwest": 22.41
+   }
+  },
+  {
+   "geography": "WV",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 3,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 1,
+    "PJM": 10,
+    "SPP": 2,
+    "Southeast": 9,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 8,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 4,
+    "Southeast": 9,
+    "Southwest": 6
+   },
+   "toxicity_points": 58.96,
+   "margins": {
+    "CAISO|Northwest": -17.91
+   }
+  },
+  {
+   "geography": "WY",
+   "objective": "Nash",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 28.93,
+   "margins": {
+    "CAISO|Northwest": 42.13
+   }
+  },
+  {
+   "geography": "US",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 3,
+    "SPP": 9,
+    "Southeast": 8,
+    "Southwest": 6
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 30.37,
+   "margins": {
+    "CAISO|Northwest": 39.26
+   }
+  },
+  {
+   "geography": "AK",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 6,
+    "Northwest": 3,
+    "PJM": 2,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 3,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "toxicity_points": 21.66,
+   "margins": {
+    "CAISO|Northwest": 56.68
+   }
+  },
+  {
+   "geography": "AL",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 33.56,
+   "margins": {
+    "CAISO|Northwest": 32.89
+   }
+  },
+  {
+   "geography": "AR",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 24.01,
+   "margins": {
+    "CAISO|Northwest": 51.97
+   }
+  },
+  {
+   "geography": "AZ",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "toxicity_points": 35.32,
+   "margins": {
+    "CAISO|Northwest": 29.35
+   }
+  },
+  {
+   "geography": "CA",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 22.75,
+   "margins": {
+    "CAISO|Northwest": 54.5
+   }
+  },
+  {
+   "geography": "CO",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 27.55,
+   "margins": {
+    "CAISO|Northwest": 44.91
+   }
+  },
+  {
+   "geography": "CT",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 25.54,
+   "margins": {
+    "CAISO|Northwest": 48.91
+   }
+  },
+  {
+   "geography": "DE",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "toxicity_points": 23.78,
+   "margins": {
+    "CAISO|Northwest": 52.44
+   }
+  },
+  {
+   "geography": "FL",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 25.38,
+   "margins": {
+    "CAISO|Northwest": 49.23
+   }
+  },
+  {
+   "geography": "GA",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.67,
+   "margins": {
+    "CAISO|Northwest": 40.65
+   }
+  },
+  {
+   "geography": "HI",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 5
+   },
+   "toxicity_points": 38.61,
+   "margins": {
+    "CAISO|Northwest": 22.78
+   }
+  },
+  {
+   "geography": "IA",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 31.0,
+   "margins": {
+    "CAISO|Northwest": 37.99
+   }
+  },
+  {
+   "geography": "ID",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 9
+   },
+   "toxicity_points": 38.61,
+   "margins": {
+    "CAISO|Northwest": 22.77
+   }
+  },
+  {
+   "geography": "IL",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 36.23,
+   "margins": {
+    "CAISO|Northwest": 27.53
+   }
+  },
+  {
+   "geography": "IN",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "toxicity_points": 24.28,
+   "margins": {
+    "CAISO|Northwest": 51.44
+   }
+  },
+  {
+   "geography": "KS",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 39.03,
+   "margins": {
+    "CAISO|Northwest": 21.95
+   }
+  },
+  {
+   "geography": "KY",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 3,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "toxicity_points": 35.73,
+   "margins": {
+    "CAISO|Northwest": 28.54
+   }
+  },
+  {
+   "geography": "LA",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 33.42,
+   "margins": {
+    "CAISO|Northwest": 33.16
+   }
+  },
+  {
+   "geography": "MA",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 27.79,
+   "margins": {
+    "CAISO|Northwest": 44.43
+   }
+  },
+  {
+   "geography": "MD",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 26.9,
+   "margins": {
+    "CAISO|Northwest": 46.2
+   }
+  },
+  {
+   "geography": "ME",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 9
+   },
+   "toxicity_points": 28.52,
+   "margins": {
+    "CAISO|Northwest": 42.96
+   }
+  },
+  {
+   "geography": "MI",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 7,
+    "MISO": 6,
+    "NYISO": 8,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 5,
+    "Southeast": 9,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 5,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 45.64,
+   "margins": {
+    "CAISO|Northwest": 8.72
+   }
+  },
+  {
+   "geography": "MN",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 24.55,
+   "margins": {
+    "CAISO|Northwest": 50.91
+   }
+  },
+  {
+   "geography": "MO",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 5,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "toxicity_points": 44.66,
+   "margins": {
+    "CAISO|Northwest": 10.68
+   }
+  },
+  {
+   "geography": "MS",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 8,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 28.42,
+   "margins": {
+    "CAISO|Northwest": 43.16
+   }
+  },
+  {
+   "geography": "MT",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "toxicity_points": 35.84,
+   "margins": {
+    "CAISO|Northwest": 28.32
+   }
+  },
+  {
+   "geography": "NC",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 6,
+    "SPP": 7,
+    "Southeast": 9,
+    "Southwest": 8
+   },
+   "toxicity_points": 35.61,
+   "margins": {
+    "CAISO|Northwest": 28.78
+   }
+  },
+  {
+   "geography": "ND",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 6,
+    "Northwest": 3,
+    "PJM": 2,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 5
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 9,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 5,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "toxicity_points": 33.01,
+   "margins": {
+    "CAISO|Northwest": 33.97
+   }
+  },
+  {
+   "geography": "NE",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 25.85,
+   "margins": {
+    "CAISO|Northwest": 48.29
+   }
+  },
+  {
+   "geography": "NH",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 9,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 10,
+    "SPP": 6,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 47.97,
+   "margins": {
+    "CAISO|Northwest": 4.06
+   }
+  },
+  {
+   "geography": "NJ",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 7
+   },
+   "toxicity_points": 38.48,
+   "margins": {
+    "CAISO|Northwest": 23.05
+   }
+  },
+  {
+   "geography": "NM",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 31.95,
+   "margins": {
+    "CAISO|Northwest": 36.1
+   }
+  },
+  {
+   "geography": "NV",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 8,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 3,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 8,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 6,
+    "PJM": 3,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 7
+   },
+   "toxicity_points": 11.97,
+   "margins": {
+    "CAISO|Northwest": 76.07
+   }
+  },
+  {
+   "geography": "NY",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 34.58,
+   "margins": {
+    "CAISO|Northwest": 30.84
+   }
+  },
+  {
+   "geography": "OH",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.89,
+   "margins": {
+    "CAISO|Northwest": 14.22
+   }
+  },
+  {
+   "geography": "OK",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 5,
+    "Northwest": 2,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.17,
+   "margins": {
+    "CAISO|Northwest": 15.67
+   }
+  },
+  {
+   "geography": "OR",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 29.77,
+   "margins": {
+    "CAISO|Northwest": 40.45
+   }
+  },
+  {
+   "geography": "PA",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 3,
+    "SPP": 9,
+    "Southeast": 8,
+    "Southwest": 6
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 30.12,
+   "margins": {
+    "CAISO|Northwest": 39.76
+   }
+  },
+  {
+   "geography": "RI",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 3,
+    "SPP": 8,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 8,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 6
+   },
+   "toxicity_points": 32.03,
+   "margins": {
+    "CAISO|Northwest": 35.94
+   }
+  },
+  {
+   "geography": "SC",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 44.53,
+   "margins": {
+    "CAISO|Northwest": 10.95
+   }
+  },
+  {
+   "geography": "SD",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 6,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 4,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 44.62,
+   "margins": {
+    "CAISO|Northwest": 10.75
+   }
+  },
+  {
+   "geography": "TN",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 6,
+    "Southwest": 8
+   },
+   "toxicity_points": 36.72,
+   "margins": {
+    "CAISO|Northwest": 26.56
+   }
+  },
+  {
+   "geography": "TX",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 8,
+    "Southeast": 6,
+    "Southwest": 9
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 6,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 42.78,
+   "margins": {
+    "CAISO|Northwest": 14.45
+   }
+  },
+  {
+   "geography": "UT",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 4,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 21.13,
+   "margins": {
+    "CAISO|Northwest": 57.74
+   }
+  },
+  {
+   "geography": "VA",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 8
+   },
+   "toxicity_points": 18.46,
+   "margins": {
+    "CAISO|Northwest": 63.07
+   }
+  },
+  {
+   "geography": "VT",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 3,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 7,
+    "SPP": 9,
+    "Southeast": 5,
+    "Southwest": 8
+   },
+   "toxicity_points": 26.38,
+   "margins": {
+    "CAISO|Northwest": 47.25
+   }
+  },
+  {
+   "geography": "WA",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 7,
+    "ISO-NE": 2,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 5,
+    "PJM": 6,
+    "SPP": 9,
+    "Southeast": 4,
+    "Southwest": 8
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 4,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 3,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 6,
+    "Southwest": 7
+   },
+   "toxicity_points": 34.94,
+   "margins": {
+    "CAISO|Northwest": 30.11
+   }
+  },
+  {
+   "geography": "WI",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 5,
+    "ISO-NE": 7,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 3,
+    "SPP": 9,
+    "Southeast": 8,
+    "Southwest": 6
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 5,
+    "SPP": 9,
+    "Southeast": 8,
+    "Southwest": 7
+   },
+   "toxicity_points": 31.52,
+   "margins": {
+    "CAISO|Northwest": 36.95
+   }
+  },
+  {
+   "geography": "WV",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 6,
+    "Northwest": 2,
+    "PJM": 8,
+    "SPP": 9,
+    "Southeast": 7,
+    "Southwest": 4
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 4,
+    "ISO-NE": 5,
+    "MISO": 10,
+    "NYISO": 3,
+    "Northwest": 2,
+    "PJM": 9,
+    "SPP": 7,
+    "Southeast": 8,
+    "Southwest": 6
+   },
+   "toxicity_points": 39.61,
+   "margins": {
+    "CAISO|Northwest": 20.79
+   }
+  },
+  {
+   "geography": "WY",
+   "objective": "Rawlsian",
+   "kemeny": {
+    "CAISO": 1,
+    "ERCOT": 6,
+    "ISO-NE": 10,
+    "MISO": 9,
+    "NYISO": 2,
+    "Northwest": 5,
+    "PJM": 4,
+    "SPP": 8,
+    "Southeast": 3,
+    "Southwest": 7
+   },
+   "promethee": {
+    "CAISO": 1,
+    "ERCOT": 3,
+    "ISO-NE": 6,
+    "MISO": 10,
+    "NYISO": 2,
+    "Northwest": 4,
+    "PJM": 8,
+    "SPP": 7,
+    "Southeast": 5,
+    "Southwest": 9
+   },
+   "toxicity_points": 36.66,
+   "margins": {
+    "CAISO|Northwest": 26.68
+   }
+  }
+ ]
+}
